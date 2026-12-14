@@ -97,7 +97,7 @@ def section(text):
 # ─────────────────────────────────────────────────────────────────────────────
 @st.cache_data
 def load_data():
-    df = pd.read_csv("data/Tourism_Demand_Forecasting_Properly_Labelled.csv")
+    df = pd.read_csv("Tourism_Demand_Forecasting_Properly_Labelled.csv")
     df["Date"] = pd.to_datetime(df["Date"], dayfirst=True)
     df = df.sort_values("Date").reset_index(drop=True)
 
